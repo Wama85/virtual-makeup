@@ -1,3 +1,5 @@
+//--Desarrollado por Wilner Mena --
+
 const mediapipeBase = "https://cdn.jsdelivr.net/npm/@mediapipe";
 
 const faceMeshScript = document.createElement("script");
